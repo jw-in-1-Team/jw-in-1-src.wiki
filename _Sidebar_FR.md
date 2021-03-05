@@ -1,4 +1,6 @@
-1. un
-2. deux
-3. trois
-4. 
+### FRENCH
+* installation
+* explication 
+### ENGLISH
+* installation
+* explication 
