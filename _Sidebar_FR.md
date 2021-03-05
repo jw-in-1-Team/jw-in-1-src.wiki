@@ -1,6 +1,6 @@
 ### FRENCH
 * [installation](https://github.com/jw-in-1-Team/jw-in-1-src/wiki)
-* explication 
+* explication du code
 ### ENGLISH
 * installation
 * explication 
