@@ -7,7 +7,7 @@ voici la procedure d'installation:
 
 ## Machine neuve ou ancienne
 
-## Pre-requis: installation des logiciels tierces parties
+## Pre-requis: installation des logiciels nécessaires
 
 ## Installation de jw-in-1
 
