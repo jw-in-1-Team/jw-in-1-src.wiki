@@ -60,7 +60,7 @@ Pour lancer JW-IN-1 au démarrage, il faut rajouter le lancement de JW-IN-1 dans
 
 1. Appuyez sur la **touche de logo Windows logo + R**, tapez **shell:startup**, puis sélectionnez OK. Cela ouvre le dossier de démarrage.
 
-2. Copiez et collez le raccourci du fichier jw-in-1.bat (qui se trouve dans le nouveau dossier C:\jw-in-1-src), dans les proprietes activez le demarrage plein ecran et une police de 28 a 36 suivant la taille de votre ordinateur pour avoir un menu de grande taille. 
+2. Copiez et collez le raccourci du fichier jw-in-1.bat (qui se trouve dans le nouveau dossier C:\jw-in-1-src), dans les proprietes activez le démarrage plein ecran et une police de 28 à 36 suivant la taille de votre ordinateur pour avoir un menu de grande taille. 
 
 
 ### Prérequis : installation des logiciels nécessaires
