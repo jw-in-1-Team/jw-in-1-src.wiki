@@ -2,7 +2,7 @@
 
 Pour comprendre le projet, visiter le site web [jw-in-1.com](https://jw-in-1.com)
 
-Welcome to the jw-in-1-src wiki! - ENGLISH Click [here](English).  
+Welcome to the jw-in-1-src wiki! - ENGLISH Click [here](https://github.com/jw-in-1-Team/jw-in-1-src/wiki/JW-IN-1-INSTALLATION).  
 
 ## voici la procédure d'installation en français : 
 
