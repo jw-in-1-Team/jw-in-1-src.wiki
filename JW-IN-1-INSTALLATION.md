@@ -95,3 +95,21 @@ To launch JW-IN-1 at startup, it is necessary to add the launch of JW-IN-1 in th
 >>* Then TEST 
 
 9. Go back to VLC and go to TOOLS>PREFERENCES>SHORTCUT>QUIT> F12 or "Q" put the same shortcut as ZOOM to exit.
+
+### Your Settings
+
+there are two files: predefined which need to be set up: 
+
+**[jw-in-1.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1.txt) ** which sets the ZOOM connection. So you need to:
+
+1. Fill in the login and password for the different zoom ( 0 Personal zoom, 1 Meeting zoom, 2 Preaching zoom .... )
+
+2. If you put this file on Google Drive, fill in the 33 characters google ID _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, and the Google Drive file will be downloaded before each start of the calculation and therefore the update is done without intervention on the computer. 
+
+**[jw-in-1-tv.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1-tv.txt) ** which sets up the JW stream.
+
+1. By default a schedule is defined and you can leave it like this, but all schedules are configurable.
+
+2. If you put this file on Google Drive, fill in the 33 characters google ID _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, and the Google Drive file will be downloaded before each launch of the calculation and so the update is done without intervention on the computer. 
+
+To understand more the project, please visit the web site [jw-in-1.com](https://jw-in-1.com)
