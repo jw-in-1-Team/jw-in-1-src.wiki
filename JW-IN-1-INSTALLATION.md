@@ -2,7 +2,7 @@
 
 To understand the project, visit the website [jw-in-1.com](https://jw-in-1.com)
 
-Welcome to the jw-in-1-src wiki! - FRENCH Click [here].  
+Welcome to the jw-in-1-src wiki! - FRENCH Click [here](https://github.com/jw-in-1-Team/jw-in-1-src/wiki/Home).  
 
 ## here is the installation procedure in English : 
 
@@ -73,7 +73,7 @@ To launch JW-IN-1 at startup, it is necessary to add the launch of JW-IN-1 in th
 
 4. Install Team-viewer or another solution (if you want to control this computer later).
 
-5. Check that Microsoft [Edge](https://www.microsoft.com/fr-fr/edge) is the latest version installed.
+5. Check that Microsoft [Edge](https://www.microsoft.com/en-us/edge) is the latest version installed.
 
 6. Install [ZOOM](https://zoom.us/support/download)
 
@@ -81,20 +81,17 @@ To launch JW-IN-1 at startup, it is necessary to add the launch of JW-IN-1 in th
 
 8. Go to the ZOOM settings and choose the following options :
  
->* Set to full screen
->* Video " touching up my appearance
->* Adjust for low light conditions
->* SHORTCURRENT> browse select F11, then _**disable**_.
->* SHORTCARD> switch to loudspeaker display f9 or "F", then activate 
->* Go to gallery F8 or others or "G" and then activate the "G" button.
->* Start video F1 or "V" and then activate the "V" video.
->* MUTE >F4 or "M" and then turn on
->* HANDS UP / DOWN >F6 or "L", then activate
->* BACKGROUND> END MEETING >F12 or "Q", then activate
->* Then TEST 
+>* General > Active "Enter full screen when starting or joining a meeting"
+>* Video > Active "touch up my appearance"
+>* Video > Active "Adjust for low light conditions"
+>* Keyboard Shorcuts 
+>>* Join Meeting select F11, then _**disable**_.
+>>* switch to speaker display f9 or "F", then activate 
+>>* switch to gallery F8 or others or "G" and then activate the "G" button.
+>>* Start/Stop video F1 or "V" and then activate the "V" video.
+>>* MUTE/Unmute my Audio >F4 or "M" and then turn on
+>>* RAISE/LOWER HAND >F6 or "L", then activate
+>>* END MEETING / CLOSE Current Windows >F12 or "Q", then activate
+>>* Then TEST 
 
-9. Go back to VLC and go to TOOLS>PREFERENCES>BACKGROUNDER>QUIT> F12 or "Q" put the same shortcut as ZOOM to exit.
-
-
-
-Translated with www.DeepL.com/Translator (free version)
+9. Go back to VLC and go to TOOLS>PREFERENCES>SHORTCUT>QUIT> F12 or "Q" put the same shortcut as ZOOM to exit.
