@@ -52,17 +52,21 @@ Pour que l’ordinateur s’éteigne juste en appuyant sur le bouton de marche O
 
 ![](https://www.jw-in-1.com/images/github/github5.jpeg)
 
-### Installation de jw-in-1
+### Installation de JW-IN-1 
 
-il suffit de telecharger le projet [jw-in-1](https://github.com/jw-in-1-Team/jw-in-1-src/archive/main.zip) et le dezipper par exemple sous C:\ 
+Il suffit de télécharger le projet [jw-in-1](https://github.com/jw-in-1-Team/jw-in-1-src/archive/main.zip) et le dézipper par exemple sous C:\ 
 
-il faudra rajouter le lancement de JW-IN-1 dans le startup de windows:
-1.appuyez sur la **touche de logo Windows logo + R**, tapez **shell:startup**, puis sélectionnez OK. Cela ouvre le dossier de démarrage..
-2. Copiez et collez le raccourci vers le nouveau fichier jw-in-1.bat (qui se trouve dans le nouveau dossier C:\jw-in-1-src)
+Pour lancer JW-IN-1 au démarrage, il faut rajouter le lancement de JW-IN-1 dans le dossier de démarrage de Windows:
+
+1. Appuyez sur la **touche de logo Windows logo + R**, tapez **shell:startup**, puis sélectionnez OK. Cela ouvre le dossier de démarrage.
+
+2. Copiez et collez le raccourci du fichier jw-in-1.bat (qui se trouve dans le nouveau dossier C:\jw-in-1-src)
 
 
-### Pre-requis: installation des logiciels nécessaires
-1. Vous pouvez installer le logo JW-IN-1 dans le compte local windows
+### Prérequis : installation des logiciels nécessaires
+
+1. Si vous souhaitez, vous pouvez installer le logo JW-IN-1 dans le compte local Windows
+
 2. Install [Python](https://www.python.org/downloads/windows/) avec l'option ”**ADD PATH / AJOUTER LE CHEMIN**” - pour windows 7 version 3.5 maximun 
 3. Installer [VLC](https://www.videolan.org/vlc/download-windows.html) 
 4. Installer Team-viewer ou une autre solution (si vous souhaitez controller ulterieurement ce ordinateur)
