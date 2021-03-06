@@ -99,17 +99,17 @@ Pour lancer JW-IN-1 au démarrage, il faut rajouter le lancement de JW-IN-1 dans
 
 il y a deux fichiers : prédéfini qui doivent être paramétrer: 
 
-**[jw-in-1.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1.txt) **qui paramètre la connexion ZOOM. Il faut donc:
+**[jw-in-1.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1.txt) ** qui paramètre la connexion ZOOM. Il faut donc:
 
-1. Renseigner le login et mot de passe pour les differents zoom ( 0 Zoom personnel, 1 Zoom reunion, 2 Zoom predication .... )
+1. Renseignez le login et mot de passe pour les différents zoom ( 0 Zoom personnel, 1 Zoom réunion, 2 Zoom prédication .... )
 
-2. Si vous mettez ce fichier sur google, renseigner le ID google 33 caracteres _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, et le fichier google drive sera telechargé avant chaque lancement du calcul et donc la mise à jour se fait sans intervention sur l'ordinateur. 
+2. Si vous mettez ce fichier sur Google Drive, renseignez le ID google 33 caractères _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, et le fichier Google Drive sera téléchargé avant chaque lancement du calcul et donc la mise à jour se fait sans intervention sur l'ordinateur. 
 
-**[jw-in-1-tv.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1-tv.txt) **qui paramétre le streaming JW.
+**[jw-in-1-tv.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1-tv.txt) ** qui paramètre le streaming JW.
 
-1. Par defaut un planning est defini et vous pouvez le laisser comme cela, mais tous les horaires sont paramétrables.
+1. Par défaut un planning est défini et vous pouvez le laisser comme cela, mais tous les horaires sont paramétrables.
 
-2. Si vous mettez ce fichier sur google,renseigner le ID google 33 caracteres _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, et le fichier google drive sera telechargé avant chaque lancement du calcul et donc la mise à jour se fait sans intervention sur l'ordinateur. 
+2. Si vous mettez ce fichier sur Google Drive, renseigner le ID google 33 caracteres _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, et le fichier Google Drive sera téléchargé avant chaque lancement du calcul et donc la mise à jour se fait sans intervention sur l'ordinateur. 
 
 
 
