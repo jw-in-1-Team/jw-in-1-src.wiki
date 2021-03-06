@@ -67,36 +67,48 @@ Pour lancer JW-IN-1 au démarrage, il faut rajouter le lancement de JW-IN-1 dans
 
 1. Si vous souhaitez, vous pouvez installer le logo JW-IN-1 dans le compte local Windows
 
-2. Install [Python](https://www.python.org/downloads/windows/) avec l'option ”**ADD PATH / AJOUTER LE CHEMIN**” - pour windows 7 version 3.5 maximun 
-3. Installer [VLC](https://www.videolan.org/vlc/download-windows.html) 
-4. Installer Team-viewer ou une autre solution (si vous souhaitez controller ulterieurement ce ordinateur)
-5. Verifier que le Microsoft [Edge](https://www.microsoft.com/fr-fr/edge) derniere version est installé.
-6. INstaller [ZOOM](https://zoom.us/support/download)
-7. creer un compte zoom et lancer une premiere connexion ZOOM avec ce compte pour initier le nom de connexion les activations cameras et micro par defaut et le zoom Personnel.
-8. aller dans parametres de zoom et choisir les options suivantes: 
->* Mettre ne plein ecran
->* Video « retoucher mon apparence »
->* Ajuster pour des conditions de faible luminosite
->* RACCOURCI> naviguer choisir F11, puis _**deactiver**_.
->* RACCOURCI> passer a affichage hautparleur f9 ou "F", puis activer 
->* RACCOURCI> passera galerie F8 ou autres ou "G", puis activer
->* RACCOURCI>démarrer la video F1 ou "V", puis activer
+2. Installez [Python](https://www.python.org/downloads/windows/) avec l'option ”**ADD PATH / AJOUTER LE CHEMIN**” - pour windows 7 version 3.5 maximun 
+
+3. Installez [VLC](https://www.videolan.org/vlc/download-windows.html) 
+
+4. Installez Team-viewer ou une autre solution (si vous souhaitez contrôler ultérieurement cet ordinateur)
+
+5. Vérifiez que Microsoft [Edge](https://www.microsoft.com/fr-fr/edge) est la dernière version installé.
+
+6. Installez [ZOOM](https://zoom.us/support/download)
+
+7. Créez un compte ZOOM et lancez une première connexion ZOOM avec ce compte pour initialiser le nom de connexion, l'activation caméra et micro par défaut et le ZOOM Personnel. 
+
+8. Allez dans les paramètres de ZOOM et choisir les options suivantes :
+ 
+>* Mettre ne plein écran
+>* Vidéo « retoucher mon apparence »
+>* Ajuster pour des conditions de faible luminosité
+>* RACCOURCI> naviguer choisir F11, puis _**désactiver**_.
+>* RACCOURCI> passer à affichage hautparleur f9 ou "F", puis activer 
+>* RACCOURCI> passer à galerie F8 ou autres ou "G", puis activer
+>* RACCOURCI> démarrer la vidéo F1 ou "V", puis activer
 >* RACCOURCI> Éteindre le son >F4 ou "M", puis activer
->* RACCOURCI>Lever / baisser la main >F6 ou "L", puis activer
->* RACCOURCI >FINIR LA REUNION >F12 ou "Q", puis activer
+>* RACCOURCI> Lever / baisser la main >F6 ou "L", puis activer
+>* RACCOURCI> FINIR LA RÉUNION >F12 ou "Q", puis activer
 >* Puis TESTER 
-9. revenir dans VLC et aller dans OUTILS>PREFERENCES>RACCOURCI >QUITTER> F12 ou "Q" mettre le meme raccourci que ZOOM pour quitter
+
+9. Revenir dans VLC et allez dans OUTILS>PREFERENCES>RACCOURCI >QUITTER> F12 ou "Q" mettre le même raccourci que ZOOM pour quitter
 
 ### Votre Paramétrage
 
-il y a deux fichiers : predefini qui peuvent doivent être parametrer: 
+il y a deux fichiers : prédéfini qui doivent être paramétrer: 
 
-**[jw-in-1.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1.txt) **qui paramétre la connexion ZOOM. Il faut donc:
+**[jw-in-1.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1.txt) **qui paramètre la connexion ZOOM. Il faut donc:
+
 1. Renseigner le login et mot de passe pour les differents zoom ( 0 Zoom personnel, 1 Zoom reunion, 2 Zoom predication .... )
+
 2. Si vous mettez ce fichier sur google, renseigner le ID google 33 caracteres _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, et le fichier google drive sera telechargé avant chaque lancement du calcul et donc la mise à jour se fait sans intervention sur l'ordinateur. 
 
 **[jw-in-1-tv.txt](https://github.com/jw-in-1-Team/jw-in-1-src/blob/main/jw-in-1-tv.txt) **qui paramétre le streaming JW.
+
 1. Par defaut un planning est defini et vous pouvez le laisser comme cela, mais tous les horaires sont paramétrables.
+
 2. Si vous mettez ce fichier sur google,renseigner le ID google 33 caracteres _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, et le fichier google drive sera telechargé avant chaque lancement du calcul et donc la mise à jour se fait sans intervention sur l'ordinateur. 
 
 
