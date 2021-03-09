@@ -71,7 +71,7 @@ To launch JW-IN-1 at startup, it is necessary to add the launch of JW-IN-1 in th
 
 3. Install [VLC](https://www.videolan.org/vlc/download-windows.html) 
 
-4. Install Team-viewer or another solution (if you want to control this computer later).
+4. Install AnyDesk(https://anydesk.com) ( P.S: problem of time limit with TEAMVIEWER) or another solution (if you want to control this computer later).
 
 5. Check that Microsoft [Edge](https://www.microsoft.com/en-us/edge) is the latest version installed.
 
