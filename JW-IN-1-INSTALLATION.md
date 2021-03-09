@@ -112,6 +112,9 @@ there are two files: predefined which need to be set up:
 
 2. If you put this file on Google Drive, fill in the 33 characters google ID _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, and the Google Drive file will be downloaded before each launch of the calculation and so the update is done without intervention on the computer. 
 
-[Video for the setup of congregation zoom log and update google drive](https://youtu.be/3EwwA_Tlsk0)
+##VIDEO for installation
+
+* [Video for the setup of congregation zoom log and update google drive](https://youtu.be/3EwwA_Tlsk0)
+* [Vido for the Setup of an assembly JW STUDIO STREAM](https://youtu.be/RAPIpyZavUA)
 
 To understand more the project, please visit the web site [jw-in-1.com](https://jw-in-1.com)
