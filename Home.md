@@ -111,6 +111,9 @@ il y a deux fichiers : prédéfini qui doivent être paramétrer:
 
 2. Si vous mettez ce fichier sur Google Drive, renseigner le ID google 33 caracteres _"set FILEID --PUT-YOUR-OUWN-ID-GOOGLE"_, et le fichier Google Drive sera téléchargé avant chaque lancement du calcul et donc la mise à jour se fait sans intervention sur l'ordinateur. 
 
-[voir la video pour le parametrage en détail](https://youtu.be/edWRcQ2AB7c)
+## VIDEO d'AIDE
+
+* [voir la video pour le parametrage en détail](https://youtu.be/edWRcQ2AB7c)
+* [video pour le parametrage d'une assemblée JW STUDIO STREAM](https://youtu.be/V_gXDwUMX4A)
 
 For understand more the project, please visit the web site [jw-in-1.com](https://jw-in-1.com)
