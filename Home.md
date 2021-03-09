@@ -71,7 +71,7 @@ Pour lancer JW-IN-1 au démarrage, il faut rajouter le lancement de JW-IN-1 dans
 
 3. Installez [VLC](https://www.videolan.org/vlc/download-windows.html) 
 
-4. Installez AnyDesk(https://anydesk.com) ( P.S: nous avons eu des problémes de limitations avec TEAMVIEWER, nous ne le recommandons pas)  ou une autre solution (si vous souhaitez contrôler ultérieurement cet ordinateur)
+4. Installez [AnyDesk](https://anydesk.com) ( P.S: nous avons eu des problémes de limitations avec TEAMVIEWER, nous ne le recommandons pas)  ou une autre solution (si vous souhaitez contrôler ultérieurement cet ordinateur)
 
 5. Vérifiez que Microsoft [Edge](https://www.microsoft.com/fr-fr/edge) est la dernière version installé.
 
